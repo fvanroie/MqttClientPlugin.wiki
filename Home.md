@@ -118,12 +118,12 @@ The value of these measures can be used in your meters to display the payload of
 
   Optionally specify the Quality of Service level for the message. The Qos defaults to `0`.
 
-  Optionally specify the Retain flag for the message. Retain defaults to `false`.
+  ~ Optionally specify the Retain flag for the message. Retain defaults to `false`.~~
   
-- `Subscribe "<topic>"`
+- ~~`Subscribe "<topic>"`~~
 
   Subcribes to the &lt;topic&gt; on the Mqtt broker.
 
-- `Unubscribe "<topic>"`
+- ~~`Unubscribe "<topic>"`~~
 
   Unsubcribes from the &lt;topic&gt; on the Mqtt broker.
