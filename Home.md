@@ -30,7 +30,6 @@ The client parameters for connecting to the Mqtt broker service.
   Port     = 1883
   Username = testuser
   Password = my$3cr3t
-  UseTls   = yes
   ```
 
 - `ClientID` *(optional)*
