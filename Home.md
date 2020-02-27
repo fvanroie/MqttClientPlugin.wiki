@@ -9,7 +9,7 @@ It is *not* advised to distribute this plugin in your own .rmskin files until a 
 ### Functionality:
 - Connect to a broker service using the Client Measure
 - Can fire Bangs on Connect, Message, Disconnect and/or Reload events
-- Subcribe to multiple topics using Topic Measures
+- Subscribe to multiple topics using Topic Measures
 - Extract a JsonPath property from Json messages
 - Use Bangs to Publish, Subscribe or Unsubscribe to topics
 - Use Functions to Publish, Subscribe or Unsubscribe to topics
@@ -82,7 +82,7 @@ The value of these measures can be used in your meters to display the payload of
   Type       = Plugin
   Plugin     = MqttClient
   ParentName = myMqttClient
-  Topic      = /stat/mytopic/first
+  Topic      = stat/mytopic/first
   Qos        = 0
   ```
 
