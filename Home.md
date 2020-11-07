@@ -126,7 +126,7 @@ Shape=Rectangle 5,125,150,50,15,15 | Fill Color 255,128,128,255
 LeftMouseUpAction=[&mqttServer:Publish(cmnd/sonoffpow_f1/Power,TOGGLE)] ; Send TOGGLE payload to topic mytopics/Power
 ```
 
-  ~~ Optionally specify the Retain flag for the message. Retain defaults to `false`.~~
+~~Optionally specify the Retain flag for the message. Retain defaults to `false`.~~
   
 - ~~`Subscribe "<topic>"`~~
 
