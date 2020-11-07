@@ -117,7 +117,16 @@ The value of these measures can be used in your meters to display the payload of
 
   Optionally specify the Quality of Service level for the message. The Qos defaults to `0`.
 
-  ~ Optionally specify the Retain flag for the message. Retain defaults to `false`.~~
+Example:
+```ini
+; Create a Publish button
+[Button1]
+Meter=Shape
+Shape=Rectangle 5,125,150,50,15,15 | Fill Color 255,128,128,255
+LeftMouseUpAction=[&mqttServer:Publish(cmnd/sonoffpow_f1/Power,TOGGLE)] ; Send TOGGLE payload to topic mytopics/Power
+```
+
+  ~~ Optionally specify the Retain flag for the message. Retain defaults to `false`.~~
   
 - ~~`Subscribe "<topic>"`~~
 
